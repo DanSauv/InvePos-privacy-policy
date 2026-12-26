@@ -22,6 +22,7 @@ InvePos-privacy-policy/
 ├── eliminar-datos/index.html     → Eliminación de datos
 ├── assets/
 │   ├── estilos.css               → estilos compartidos
+│   ├── portada.css               → estilos y animaciones solo de la portada
 │   ├── icono.png                 → logo / favicon
 │   └── mascota.png               → mascota de la portada
 ├── robots.txt
@@ -90,5 +91,6 @@ Cuando el sitio esté publicado con el dominio definitivo, actualizar:
 
 | Fecha | Cambio |
 |---|---|
+| 2026-12-26 | Portada rediseñada: pasos, fiao, web en app.invepos.com, preguntas frecuentes, botón «Entrar» y animaciones al desplazar (`assets/portada.css`) |
 | 2026-10-05 | v1.1: respaldo en Google Drive, 3 páginas nuevas, política en `/politica-de-privacidad/`, dominio propio `invepos.com` |
 | 2026-09-14 | Versión inicial (portada + política de privacidad) |

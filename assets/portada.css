@@ -244,3 +244,7 @@ section.alt .calc-card{background:var(--surface)}
   .franja .wrap{gap:14px}
   .etiquetas span{font-size:13px;padding:5px 11px}
 }
+
+/* Teléfonos del inicio completos, sin cortar la parte de abajo */
+.telefono.uno{bottom:24px}
+.telefono.dos{bottom:0}

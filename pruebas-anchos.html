@@ -18,5 +18,8 @@
     };
     setTimeout(medir,800); setTimeout(medir,2000);
   });
+  const info=()=>{document.getElementById('info').dataset.y=scrollY;document.getElementById('info').textContent=document.getElementById('info').textContent.replace(/ · y=\d+/,'')+' · y='+Math.round(scrollY)};
+  addEventListener('keydown',e=>{if(e.key==='j'){scrollBy(0,innerHeight);setTimeout(info,100)}});
+  addEventListener('scroll',()=>setTimeout(info,50));
 }
 </script></body></html>

@@ -4,11 +4,7 @@
    ============================================================ */
 
 /* ---------- Cabecera ---------- */
-.topbar .acceso{display:flex;align-items:center;gap:10px;margin-left:12px}
-.btn.claro{background:var(--very-soft);color:var(--deep) !important;box-shadow:none}
-.btn.claro:hover{background:var(--soft)}
 @media (max-width:900px){
-  .topbar .acceso{margin-left:auto}
   .topbar .acceso .btn:not(.entrar){display:none}
 }
 
@@ -34,12 +30,12 @@
 /* ---------- Teléfonos ---------- */
 .telefonos{position:relative;height:560px}
 .telefono{
-  position:absolute;bottom:-40px;width:270px;aspect-ratio:1/2.02;
+  position:absolute;bottom:-40px;width:270px;
   background:#0B1530;border-radius:42px;padding:10px;
   box-shadow:0 30px 60px rgba(2,20,60,.45),inset 0 0 0 2px rgba(255,255,255,.08);
 }
-.telefono .pantalla{width:100%;height:100%;border-radius:33px;overflow:hidden;background:var(--bg);position:relative}
-.telefono .pantalla > img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.telefono .pantalla{width:100%;border-radius:33px;overflow:hidden;background:#fff;position:relative}
+.telefono .pantalla > img{width:100%;height:auto;display:block}
 .telefono:before{ /* cámara */
   display:none;
   content:"";position:absolute;top:20px;left:50%;transform:translateX(-50%);
@@ -221,4 +217,30 @@ section.alt .calc-card{background:var(--surface)}
 @media (max-width:900px){
   .calc{grid-template-columns:1fr;gap:28px}
   .galeria .telefono{width:200px}
+}
+
+/* ---------- Sin desborde horizontal en pantallas estrechas ---------- */
+.portada-hero .wrap > *, .bloque > *, .calc > *, .pasos > *, .grid > *{min-width:0}
+.ventana{overflow:hidden;width:100%}
+.kpis4{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.calc-res{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.calc-res b{overflow-wrap:anywhere}
+.calc-card input{width:100%;min-width:0}
+.aviso-web{margin-top:12px;font-size:14px;color:var(--muted)}
+@media (max-width:900px){
+  .portada-hero .wrap{grid-template-columns:minmax(0,1fr)}
+  .bloque{grid-template-columns:minmax(0,1fr)}
+  .calc{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:600px){
+  .calc-card{padding:20px}
+  .calc-res b{font-size:16px}
+  .calc-res .grande b{font-size:22px}
+  .escritorio{grid-template-columns:92px minmax(0,1fr)}
+}
+@media (max-width:380px){
+  .topbar .brand{font-size:18px}
+  .topbar .wrap{gap:12px}
+  .franja .wrap{gap:14px}
+  .etiquetas span{font-size:13px;padding:5px 11px}
 }

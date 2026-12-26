@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<title>Prueba de anchos (temporal)</title>
+<style>body{margin:0;font:14px system-ui;background:#ddd}#info{padding:8px 12px;background:#fff;font-weight:700}iframe{border:0;display:block;background:#fff}</style></head>
+<body><div id="info">midiendo…</div><iframe id="f"></iframe>
+<script>
+{
+  const q=new URLSearchParams(location.search), w=parseInt(q.get('w')||'360',10), pag=q.get('p')||'./';
+  const f=document.getElementById('f'); f.style.width=w+'px'; f.style.height='800px'; f.src=pag;
+  f.addEventListener('load',()=>{
+    const d=f.contentDocument, el=d.documentElement;
+    d.querySelectorAll('.aparece').forEach(e=>e.classList.add('visible'));
+    const medir=()=>{
+      const anchos=[...d.querySelectorAll('body *')].filter(e=>e.getBoundingClientRect().right>el.clientWidth+0.5).slice(0,5).map(e=>(e.className||e.tagName)+':'+Math.round(e.getBoundingClientRect().right));
+      document.getElementById('info').textContent='ancho '+w+' px · scrollWidth '+el.scrollWidth+' · clientWidth '+el.clientWidth+' · desborde '+(el.scrollWidth-el.clientWidth)+' px · '+anchos.join(' | ');
+      f.style.height=el.scrollHeight+'px';
+    };
+    setTimeout(medir,800); setTimeout(medir,2000);
+  });
+}
+</script></body></html>

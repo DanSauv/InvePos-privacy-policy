@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex">
 <title>Prueba de anchos (temporal)</title>
-<style>html,body{margin:0;background:#ddd;overflow-x:hidden}#info{position:fixed;right:0;bottom:0;padding:4px 8px;background:#000;color:#fff;font:12px system-ui;z-index:9}iframe{border:0;display:block;background:#fff}</style></head>
+<style>html,body{margin:0;background:#ddd;overflow-x:hidden}iframe{overflow:hidden}#info{position:fixed;right:0;bottom:0;padding:4px 8px;background:#000;color:#fff;font:12px system-ui;z-index:9}iframe{border:0;display:block;background:#fff}</style></head>
 <body><div id="info">midiendo…</div><iframe id="f"></iframe>
 <script>
 {
@@ -10,13 +10,13 @@
   f.addEventListener('load',()=>{
     const d=f.contentDocument, el=d.documentElement;
     d.querySelectorAll('.aparece').forEach(e=>e.classList.add('visible'));
+    d.querySelectorAll('img').forEach(i=>i.loading='eager');
     const st=d.createElement('style'); st.textContent='*{animation:none!important;transition:none!important}'; d.head.appendChild(st);
     const medir=()=>{
       document.getElementById('info').textContent='ancho '+w+' · desborde '+(el.scrollWidth-el.clientWidth)+' px · alto '+el.scrollHeight;
       f.style.height=el.scrollHeight+'px';
-      window.scrollTo(0,y);
     };
-    setTimeout(medir,800); setTimeout(medir,2000);
+    [800,2000,3500,5000,7000].forEach(t=>setTimeout(medir,t));
   });
   const info=()=>{document.getElementById('info').dataset.y=scrollY;document.getElementById('info').textContent=document.getElementById('info').textContent.replace(/ · y=\d+/,'')+' · y='+Math.round(scrollY)};
   addEventListener('keydown',e=>{if(e.key==='j'){scrollBy(0,innerHeight);setTimeout(info,100)}});

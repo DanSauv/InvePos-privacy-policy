@@ -195,5 +195,7 @@ footer .brand{color:#fff}
   section h2{font-size:26px}
   .doc{padding:24px}
   .doc h1{font-size:27px}
+  .doc{overflow-wrap:anywhere}
+  .doc table{display:block;overflow-x:auto;font-size:13.5px}
   .topbar .wrap{height:62px}
 }

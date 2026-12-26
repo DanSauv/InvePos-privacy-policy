@@ -19,7 +19,7 @@
     [800,2000,3500,5000,7000].forEach(t=>setTimeout(medir,t));
   });
   const info=()=>{document.getElementById('info').dataset.y=scrollY;document.getElementById('info').textContent=document.getElementById('info').textContent.replace(/ · y=\d+/,'')+' · y='+Math.round(scrollY)};
-  addEventListener('keydown',e=>{if(e.key==='j'){scrollBy(0,innerHeight);setTimeout(info,100)}});
+  addEventListener('keydown',e=>{if(e.key==='h'||e.key==='j')document.getElementById('info').style.display='none';if(e.key==='j'){scrollBy(0,innerHeight)}});
   addEventListener('scroll',()=>setTimeout(info,50));
 }
 </script></body></html>

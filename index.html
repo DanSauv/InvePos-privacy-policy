@@ -52,10 +52,11 @@
       </div>
 
       <div class="telefonos aparece" aria-hidden="true">
-        <!-- Para usar capturas reales: cambiar el contenido de .pantalla por
-             <img src="assets/capturas/venta.png" alt="..."> -->
+        <!-- Capturas reales: subir venta.png, reportes.png, clientes.png y web-panel.png a
+             assets/capturas/. Si un archivo no existe, se ve la pantalla de ejemplo. -->
         <div class="telefono uno">
           <div class="pantalla">
+            <img class="captura" src="assets/capturas/venta.png" alt="Pantalla de venta de InvePos" onerror="this.remove()">
             <div class="barra"><span>9:41</span><span>●●●</span></div>
             <div class="cab"><b>Nueva venta</b><small>Minimarket El Progreso · 4 productos</small></div>
             <div class="item"><i>🍚</i><span>Arroz 5 lb</span><b>RD$ 250</b></div>
@@ -68,6 +69,7 @@
         </div>
         <div class="telefono dos">
           <div class="pantalla">
+            <img class="captura" src="assets/capturas/reportes.png" alt="Resumen del día en InvePos" onerror="this.remove()">
             <div class="barra"><span>9:41</span><span>●●●</span></div>
             <div class="cab"><b>Resumen de hoy</b><small>Minimarket El Progreso</small></div>
             <div class="kpis">
@@ -114,6 +116,7 @@
       <div class="media aparece" aria-hidden="true">
         <div class="telefono">
           <div class="pantalla">
+            <img class="captura" src="assets/capturas/clientes.png" alt="Clientes con fiao en InvePos" onerror="this.remove()">
             <div class="barra"><span>9:41</span><span>●●●</span></div>
             <div class="cab"><b>Clientes</b><small>Minimarket El Progreso · saldos pendientes</small></div>
             <div class="item"><i>👩</i><span>María P.<br><small style="color:var(--muted)">2 de 4 cuotas</small></span><b>RD$ 1,200</b></div>
@@ -142,18 +145,38 @@
     <div class="wrap bloque invertido">
       <div class="media aparece" aria-hidden="true">
         <div class="ventana">
-          <div class="top"><i></i><i></i><i></i><span>app.invepos.com · Minimarket El Progreso</span></div>
-          <div class="cuerpo">
-            <div class="menu"><b></b><b></b><b></b><b></b><b></b></div>
-            <div class="contenido pantalla">
-              <div class="kpis" style="margin:0 0 10px">
-                <div class="kpi"><small>Ventas del mes</small><b>RD$ 184,300</b></div>
-                <div class="kpi"><small>Productos</small><b>326</b></div>
+          <div class="top"><i></i><i></i><i></i><span>app.invepos.com</span></div>
+          <div class="escritorio">
+            <aside>
+              <div class="logo"><img src="assets/icono.png" alt=""><div><b>InvePos</b><small>Administración</small></div></div>
+              <nav>
+                <span class="activo"><em>◧</em>Panel</span><span><em>▤</em>Ventas</span><span><em>◫</em>Productos</span>
+                <span><em>⇄</em>Movimientos</span><span><em>☺</em>Clientes</span><span><em>▥</em>Suplidores</span>
+                <span><em>⏳</em>Créditos</span><span><em>▽</em>Gastos y caja</span><span><em>▦</em>Reportes</span>
+              </nav>
+            </aside>
+            <div class="panel">
+              <div class="cabecera"><b>Minimarket El Progreso</b><span>Salir</span></div>
+              <div class="cuerpo-panel">
+                <b class="titulo">Panel</b>
+                <small>Resumen de Minimarket El Progreso · Principal</small>
+                <div class="kpis4">
+                  <div><p><i style="background:#0169EF"></i>Ventas de hoy</p><b>RD$ 8,450</b><small>+12.4 % vs. período anterior</small><svg viewBox="0 0 100 24"><polyline points="0,18 15,14 30,16 45,9 60,12 75,6 100,4" fill="none" stroke="#0169EF" stroke-width="2"/></svg></div>
+                  <div><p><i style="background:#22C55E"></i>Ganancia neta de hoy</p><b>RD$ 2,130</b><small>Ganancia bruta hoy · RD$ 2,730</small><svg viewBox="0 0 100 24"><polyline points="0,16 15,17 30,12 45,13 60,8 75,10 100,6" fill="none" stroke="#22C55E" stroke-width="2"/></svg></div>
+                  <div><p><i style="background:#F59E0B"></i>Gastos de hoy</p><b>RD$ 600</b><small>Retiros aparte · RD$ 0</small><svg viewBox="0 0 100 24"><polyline points="0,12 15,15 30,10 45,16 60,14 75,17 100,13" fill="none" stroke="#F59E0B" stroke-width="2"/></svg></div>
+                  <div><p><i style="background:#8B5CF6"></i>Por cobrar</p><b>RD$ 2,450</b><small>Saldo pendiente de créditos activos</small></div>
+                </div>
+                <div class="actividad">
+                  <p class="ct">Actividad reciente</p>
+                  <div><span>Venta 1042<small>10:32 a. m.</small></span><b class="pos">RD$ 670</b></div>
+                  <div><span>Gasto<small>9:15 a. m. · Hielo</small></span><b class="neg">-RD$ 600</b></div>
+                  <div><span>Entrada de stock<small>8:40 a. m. · Arroz 5 lb</small></span><b>+24 unidades</b></div>
+                </div>
               </div>
-              <div class="barras" style="margin:0 0 10px"><div style="height:45%"></div><div style="height:60%"></div><div style="height:52%"></div><div style="height:78%"></div><div style="height:66%"></div><div style="height:90%"></div><div style="height:72%"></div><div style="height:84%"></div></div>
-              <div class="muestra">Vista de ejemplo</div>
             </div>
           </div>
+          <img class="captura" src="assets/capturas/web-panel.png" alt="Panel de InvePos web" onerror="this.remove()">
+          <div class="muestra">Vista de ejemplo</div>
         </div>
       </div>
       <div class="aparece">

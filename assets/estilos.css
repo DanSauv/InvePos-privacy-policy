@@ -72,6 +72,9 @@ p{margin:0 0 1em}
 .btn.ghost{background:var(--surface);color:var(--primary) !important;border:1.5px solid var(--primary);box-shadow:none}
 .btn.ghost:hover{background:var(--very-soft)}
 .btn.small{padding:10px 18px;font-size:14px}
+.btn.claro{background:var(--very-soft);color:var(--deep) !important;box-shadow:none}
+.btn.claro:hover{background:var(--soft)}
+.topbar .acceso{display:flex;align-items:center;gap:10px;margin-left:12px;flex:none}
 
 /* ---------- Hero ---------- */
 .hero{
@@ -184,6 +187,7 @@ footer .brand{color:#fff}
   .destacado{grid-template-columns:1fr}
   footer .cols{grid-template-columns:1fr}
   .nav{display:none}
+  .topbar .acceso{margin-left:auto}
 }
 @media (max-width:600px){
   .grid,.grid.two{grid-template-columns:1fr}
@@ -191,5 +195,7 @@ footer .brand{color:#fff}
   section h2{font-size:26px}
   .doc{padding:24px}
   .doc h1{font-size:27px}
+  .doc{overflow-wrap:anywhere}
+  .doc table{display:block;overflow-x:auto;font-size:13.5px}
   .topbar .wrap{height:62px}
 }

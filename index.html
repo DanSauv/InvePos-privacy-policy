@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>InvePos — Inventario, ventas y facturación para tu negocio</title>
-<meta name="description" content="Controla tu inventario y registra ventas desde el celular, incluso sin internet. Puedes empezar sin registrarte. InvePos es gratis con anuncios de Google AdMob.">
+<meta name="description" content="Punto de venta e inventario para colmados, tiendas y pequeños negocios. Vende sin internet, escanea códigos, controla el fiao, los gastos y tus ganancias, y usa tu negocio también en la computadora.">
 <link rel="canonical" href="https://www.invepos.com/">
 <meta property="og:title" content="InvePos — Inventario, ventas y facturación para tu negocio">
-<meta property="og:description" content="Controla tu inventario y registra ventas desde el celular, incluso sin internet. Puedes empezar sin registrarte. InvePos es gratis con anuncios de Google AdMob.">
+<meta property="og:description" content="Vende sin internet, escanea códigos, controla el fiao, los gastos y tus ganancias desde el celular o la computadora.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.invepos.com/">
 <meta property="og:image" content="https://www.invepos.com/assets/icono.png">
@@ -15,114 +15,298 @@
 <link rel="icon" href="assets/icono.png">
 <link rel="apple-touch-icon" href="assets/icono.png">
 <link rel="stylesheet" href="assets/estilos.css">
+<link rel="stylesheet" href="assets/portada.css">
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 <header class="topbar">
   <div class="wrap">
     <a class="brand" href="./"><img src="assets/icono.png" alt="InvePos">InvePos</a>
     <nav class="nav">
+      <a href="#como-funciona">Cómo funciona</a>
       <a href="#funciones">Funciones</a>
-      <a href="#respaldo">Respaldo</a>
-      <a href="soporte/">Soporte</a>
-      <a href="politica-de-privacidad/">Privacidad</a>
-      <a class="btn small" href="#descargar">Descargar</a>
+      <a href="#calculadora">Haz la cuenta</a>
+      <a href="#preguntas">Preguntas</a>
     </nav>
+    <div class="acceso">
+      <a class="btn small claro entrar" href="https://app.invepos.com/login">Entrar</a>
+      <a class="btn small" href="#descargar">Descargar</a>
+    </div>
   </div>
 </header>
+
 <main>
-  <section class="hero">
+  <!-- ===================== HERO ===================== -->
+  <section class="portada-hero">
     <div class="wrap">
-      <div>
-        <h1>Tu inventario y tus ventas, en tu propio teléfono</h1>
-        <p class="lead">Gestiona productos, clientes, créditos, gastos y proveedores desde tu celular. Empieza sin registrarte y vende <strong>sin internet</strong>. InvePos es gratuita y muestra <strong>anuncios de Google AdMob</strong>.</p>
+      <div class="texto aparece">
+        <h1>Vende, cobra y controla tu inventario <em>desde el celular</em></h1>
+        <p class="lead">Punto de venta, inventario, fiao, gastos y reportes en una sola app. Empieza sin registrarte y vende <strong>aunque se vaya el internet</strong>.</p>
         <div class="acciones">
-          <a class="btn" href="#descargar">Descargar la app</a>
-          <a class="btn ghost" href="#funciones">Ver funciones</a>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.sauvdev.invepos" target="_blank" rel="noopener">Descargar gratis en Google Play</a>
+          <a class="btn ghost" href="https://app.invepos.com/login">Entrar desde la computadora</a>
+        </div>
+        <div class="etiquetas">
+          <span>Colmados</span><span>Minimarkets</span><span>Ferreterías</span><span>Tiendas de ropa</span><span>Salones</span>
         </div>
       </div>
-      <div><img class="mascota" src="assets/mascota.png" alt="Mascota de InvePos saludando"></div>
+
+      <div class="telefonos aparece">
+        <div class="telefono uno"><div class="pantalla"><img src="assets/capturas/vender.webp" alt="Pantalla Vender de InvePos con el catálogo de productos" width="540" height="1019"></div></div>
+        <div class="telefono dos"><div class="pantalla"><img src="assets/capturas/inicio.webp" alt="Pantalla de inicio de InvePos con el resumen de hoy" width="540" height="960"></div></div>
+      </div>
     </div>
   </section>
 
-  <div class="trust">
+  <div class="franja">
     <div class="wrap">
-      <span class="chip"><span class="dot"></span> Funciona sin conexión</span>
-      <span class="chip"><span class="dot"></span> No requiere registro</span>
-      <span class="chip"><span class="dot"></span> Gratis con anuncios</span>
-      <span class="chip"><span class="dot"></span> Sin analítica</span>
-      <span class="chip"><span class="dot"></span> Respaldo en tu Google Drive</span>
+      <div><span>📶</span>Funciona sin conexión</div>
+      <div><span>👤</span>No requiere registro</div>
+      <div><span>💻</span>También en la computadora</div>
+      <div><span>☁️</span>Respaldo en tu Google Drive</div>
     </div>
   </div>
 
-  <section id="funciones">
-    <div class="wrap">
-      <div class="eyebrow">Todo en una sola app</div>
-      <h2>Lo que puedes hacer con InvePos</h2>
-      <p class="intro">Desde el inventario hasta el comprobante de la venta. Sin módulos de pago, sin sorpresas y sin necesitar conexión a internet.</p>
-      <div class="grid">
-        <div class="card"><div class="ico">📦</div><h3>Inventario</h3><p>Productos con foto, precio, costo, existencias, categorías y código de barras.</p></div>
-        <div class="card"><div class="ico">🛒</div><h3>Punto de venta</h3><p>Carrito, descuentos, cambio, métodos de pago y comprobante en PDF para tu cliente.</p></div>
-        <div class="card"><div class="ico">📷</div><h3>Escáner de códigos</h3><p>Lee el código de barras con la cámara y agrega el producto al carrito al instante.</p></div>
-        <div class="card"><div class="ico">👥</div><h3>Clientes y créditos</h3><p>Quién te debe, cuánto, con cuotas y abonos. Todo el historial de cada cliente.</p></div>
-        <div class="card"><div class="ico">💸</div><h3>Gastos y retiros</h3><p>Registra lo que sale del negocio y adjunta la foto del comprobante.</p></div>
-        <div class="card"><div class="ico">🚚</div><h3>Proveedores y compras</h3><p>A quién le compras, qué le compraste y a qué precio entró la mercancía.</p></div>
-        <div class="card"><div class="ico">📊</div><h3>Reportes</h3><p>Ventas, ganancias y márgenes del día, la semana o el mes. En pantalla y en PDF.</p></div>
-        <div class="card"><div class="ico">🔔</div><h3>Notificaciones</h3><p>Avisos de existencias bajas y recordatorios que tú mismo programas.</p></div>
-        <div class="card"><div class="ico">☁️</div><h3>Respaldo en Google Drive</h3><p>Copia de seguridad manual o automática, guardada en tu propia cuenta de Google.</p></div>
+  <!-- ===================== CÓMO FUNCIONA ===================== -->
+  <section id="como-funciona">
+    <div class="wrap centro">
+      <div class="eyebrow">Así de fácil</div>
+      <h2>Empieza a vender hoy mismo</h2>
+      <p class="intro">No necesitas cuenta, computadora ni equipo especial. Solo tu teléfono.</p>
+      <div class="pasos">
+        <div class="paso aparece"><h3>Descarga la app</h3><p>Gratis en Google Play, para Android 7.0 o superior. Entras como invitado, sin dar tu correo.</p></div>
+        <div class="paso aparece"><h3>Agrega tus productos</h3><p>Con foto, precio, costo y existencias. Escanea el código de barras con la cámara y listo.</p></div>
+        <div class="paso aparece"><h3>Vende y cobra</h3><p>Arma el carrito, aplica descuentos, da el cambio y envía el comprobante en PDF a tu cliente.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="alt" id="respaldo">
-    <div class="wrap">
-      <div class="eyebrow">Tus datos, a salvo</div>
-      <h2>Respaldo automático en tu Google Drive</h2>
-      <p class="intro">Si pierdes el teléfono, cambias de equipo o reinstalas la app, tu negocio no se pierde.</p>
-      <div class="destacado">
-        <div>
-          <ul class="lista-check">
-            <li><strong>Elige la hora.</strong> InvePos guarda la copia todos los días o cada semana, a la hora que tú decidas.</li>
-            <li><strong>Va directo a tu cuenta.</strong> El respaldo viaja de tu teléfono a tu propio Google Drive. Nosotros no lo recibimos ni lo vemos.</li>
-            <li><strong>Aviso si falta espacio.</strong> Si tu Drive está lleno, la app te lo dice claro y tus datos locales no se borran.</li>
-            <li><strong>Restaurar es tu decisión.</strong> Al recuperar una copia puedes <strong>combinar</strong> (agregar lo que falta) o <strong>sobrescribir</strong> (reemplazar todo), confirmándolo antes.</li>
-            <li><strong>Directo a tu Google Drive.</strong> El respaldo no pasa por la nube de InvePos: va de tu teléfono a tu cuenta de Google y nosotros no podemos leerlo.</li>
-          </ul>
-        </div>
-        <div>
-          <div class="card">
-            <div class="ico">🔒</div>
-            <h3>Qué permiso pide exactamente</h3>
-            <p style="margin-bottom:14px">InvePos solicita el permiso <em>"ver, editar, crear y eliminar solo los archivos que esta app usa en tu Google Drive"</em>. Eso significa que:</p>
-            <ul class="lista-check">
-              <li>Solo puede tocar la carpeta <strong>InvePos</strong> que la app crea.</li>
-              <li>No puede ver ni modificar tus fotos, documentos ni ningún otro archivo de tu Drive.</li>
-              <li>Puedes revocar el acceso cuando quieras desde tu cuenta de Google.</li>
-            </ul>
-            <p style="margin:16px 0 0"><a href="politica-de-privacidad/">Ver cómo tratamos tus datos →</a></p>
-          </div>
-        </div>
+  <!-- ===================== FLUJOS CON TELÉFONOS ===================== -->
+  <section class="alt" id="funciones">
+    <div class="wrap bloque">
+      <div class="media aparece"><div class="telefono"><div class="pantalla"><img src="assets/capturas/productos.webp" alt="Pantalla Productos de InvePos con escáner y existencias" width="540" height="1120" loading="lazy"></div></div></div>
+      <div class="aparece">
+        <div class="eyebrow">Inventario y escáner</div>
+        <h2>Escanea fácil y rápido</h2>
+        <p>Busca por nombre o lee el código de barras con la cámara. El producto entra al carrito o a tu inventario en segundos.</p>
+        <ul class="lista-check">
+          <li><strong>Catálogo por categorías.</strong> Cada producto con foto, precio, costo y existencias.</li>
+          <li><strong>Lo que tienes en stock, de un vistazo.</strong> Valor del inventario, ganancia estimada y productos sin stock o con stock bajo.</li>
+          <li><strong>Entradas y salidas.</strong> Registra la mercancía que entra y la que sale.</li>
+        </ul>
       </div>
     </div>
   </section>
 
   <section>
-    <div class="wrap">
-      <div class="eyebrow">Privacidad por diseño</div>
-      <h2>Tus datos, en tu teléfono o en la nube</h2>
-      <p class="intro">Sin cuenta, todo lo que registras —productos, ventas, clientes, créditos, gastos— se queda en tu teléfono. Con una cuenta opcional, tus datos se sincronizan en la nube de InvePos para que los uses en varios teléfonos y en la computadora.</p>
-      <div class="grid two">
-        <div class="card"><div class="ico">🚫</div><h3>Lo que no hacemos</h3><p>No vendemos ni compartimos tu información y no usamos analítica de tu actividad. InvePos es gratuita y se financia con anuncios de Google AdMob; tus ventas, productos y clientes no se usan para publicidad.</p></div>
-        <div class="card"><div class="ico">✅</div><h3>Lo que sí controlas</h3><p>Tú decides si activas el respaldo, dónde guardarlo y cuándo borrarlo. Al desinstalar la app se elimina la base de datos del teléfono; si tienes cuenta, los datos sincronizados en la nube se conservan hasta que los elimines.</p></div>
+    <div class="wrap bloque invertido">
+      <div class="media aparece"><div class="telefono"><div class="pantalla"><img src="assets/capturas/reportes.webp" alt="Pantalla de reportes de InvePos con ventas y ganancias de los últimos 7 días" width="540" height="1151" loading="lazy"></div></div></div>
+      <div class="aparece">
+        <div class="eyebrow">Reportes</div>
+        <h2>Analiza ventas y ganancias al día</h2>
+        <p>Ventas, ganancia, margen y facturación del día, la semana o el mes, con la comparación contra el período anterior.</p>
+        <ul class="lista-check">
+          <li><strong>Ingresos por día.</strong> Toca una barra para ver el detalle de ese día.</li>
+          <li><strong>Ventas canceladas a la vista.</strong> Sabes qué se anuló y cuándo.</li>
+          <li><strong>En pantalla y en PDF.</strong> Para revisar o para compartir.</li>
+        </ul>
       </div>
     </div>
   </section>
 
+  <section class="alt">
+    <div class="wrap bloque">
+      <div class="media aparece"><div class="telefono"><div class="pantalla"><img src="assets/capturas/gastos.webp" alt="Pantalla Gastos y retiros de InvePos" width="540" height="1113" loading="lazy"></div></div></div>
+      <div class="aparece">
+        <div class="eyebrow">Gastos y caja</div>
+        <h2>Controla cada salida de dinero</h2>
+        <p>Separa los gastos del negocio de tus retiros personales y mantén tus cuentas claras.</p>
+        <ul class="lista-check">
+          <li><strong>Gastos por categoría.</strong> Con foto del comprobante.</li>
+          <li><strong>Retiros personales aparte.</strong> Lo que sacas para ti no se mezcla con el negocio.</li>
+          <li><strong>Disponible en caja.</strong> Siempre sabes cuánto dinero tienes.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap bloque invertido">
+      <div class="media aparece"><div class="telefono"><div class="pantalla"><img src="assets/capturas/respaldo.webp" alt="Pantalla Respaldo de InvePos con respaldo automático en Google Drive" width="540" height="1063" loading="lazy"></div></div></div>
+      <div class="aparece" id="respaldo">
+        <div class="eyebrow">Tus datos, a salvo</div>
+        <h2>Tu información siempre segura</h2>
+        <p>Si pierdes el teléfono, cambias de equipo o reinstalas la app, tu negocio no se pierde.</p>
+        <ul class="lista-check">
+          <li><strong>Respaldo automático.</strong> Todos los días o cada semana, a la hora que elijas.</li>
+          <li><strong>Directo a tu Google Drive.</strong> La copia va de tu teléfono a tu cuenta de Google; nosotros no la vemos.</li>
+          <li><strong>Restaurar es tu decisión.</strong> Combina lo que falta o reemplaza todo, confirmándolo antes.</li>
+        </ul>
+        <p style="margin-top:18px"><a href="politica-de-privacidad/">Ver cómo tratamos tus datos →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALERÍA ===================== -->
+  <section class="alt galeria-sec">
+    <div class="wrap">
+      <div class="centro">
+        <div class="eyebrow">Mírala por dentro</div>
+        <h2>Así se ve InvePos en tu teléfono</h2>
+      </div>
+      <div class="galeria-ctrl">
+        <button type="button" class="flecha" id="g-prev" aria-label="Anterior">‹</button>
+        <button type="button" class="flecha" id="g-next" aria-label="Siguiente">›</button>
+      </div>
+    </div>
+    <div class="galeria" id="galeria" tabindex="0" aria-label="Pantallas de InvePos">
+      <figure><div class="telefono"><div class="pantalla"><img src="assets/capturas/vender.webp" alt="Vender" loading="lazy" width="540" height="1019"></div></div><figcaption>Vender</figcaption></figure>
+      <figure><div class="telefono"><div class="pantalla"><img src="assets/capturas/inicio.webp" alt="Inicio" loading="lazy" width="540" height="960"></div></div><figcaption>Inicio</figcaption></figure>
+      <figure><div class="telefono"><div class="pantalla"><img src="assets/capturas/productos.webp" alt="Productos" loading="lazy" width="540" height="1120"></div></div><figcaption>Productos</figcaption></figure>
+      <figure><div class="telefono"><div class="pantalla"><img src="assets/capturas/reportes.webp" alt="Reportes" loading="lazy" width="540" height="1151"></div></div><figcaption>Reportes</figcaption></figure>
+      <figure><div class="telefono"><div class="pantalla"><img src="assets/capturas/gastos.webp" alt="Gastos y retiros" loading="lazy" width="540" height="1113"></div></div><figcaption>Gastos y retiros</figcaption></figure>
+      <figure><div class="telefono"><div class="pantalla"><img src="assets/capturas/respaldo.webp" alt="Respaldo" loading="lazy" width="540" height="1063"></div></div><figcaption>Respaldo</figcaption></figure>
+      <figure><div class="telefono"><div class="pantalla"><img src="assets/capturas/guia.webp" alt="Guía rápida" loading="lazy" width="540" height="932"></div></div><figcaption>Guía rápida</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ===================== PARA TU NEGOCIO ===================== -->
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">Para tu negocio</div>
+      <h2>Lo que también hace por ti</h2>
+      <p class="intro">Funciones pensadas para el día a día de un colmado, una tienda o un minimarket.</p>
+      <div class="grid two">
+        <div class="card aparece"><div class="ico">👥</div><h3>Fiao con cuotas</h3><p>Ventas a crédito con cuotas y abonos. Sabes quién te debe, cuánto y desde cuándo, y abres su WhatsApp desde la app.</p></div>
+        <div class="card aparece"><div class="ico">🚚</div><h3>Proveedores y compras</h3><p>A quién le compras, qué le compraste y a qué precio entró la mercancía.</p></div>
+        <div class="card aparece"><div class="ico">🧾</div><h3>Comprobante en PDF</h3><p>Descuentos, métodos de pago y el cambio calculado. Envía el comprobante a tu cliente al terminar.</p></div>
+        <div class="card aparece"><div class="ico">🔔</div><h3>Avisos y recordatorios</h3><p>Alertas de stock bajo con el límite que tú ajustas, y recordatorios que programas.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CALCULADORA ===================== -->
+  <section class="alt" id="calculadora">
+    <div class="wrap calc">
+      <div class="aparece">
+        <div class="eyebrow">Haz la cuenta</div>
+        <h2>¿Cuánto te deja lo que vendes?</h2>
+        <p>Pon el precio, lo que te cuesta y cuántas unidades vendes al día. InvePos hace esta cuenta por ti con cada venta.</p>
+      </div>
+      <form class="calc-card aparece" id="calc" onsubmit="return false">
+        <label>Precio de venta (RD$)<input id="c-precio" type="number" inputmode="decimal" min="0" step="any" value="250"></label>
+        <label>Costo (RD$)<input id="c-costo" type="number" inputmode="decimal" min="0" step="any" value="190"></label>
+        <label>Unidades vendidas al día<input id="c-unid" type="number" inputmode="numeric" min="0" step="1" value="20"></label>
+        <div class="calc-res">
+          <div><small>Ganancia por unidad</small><b id="r-unidad">—</b></div>
+          <div><small>Margen</small><b id="r-margen">—</b></div>
+          <div><small>Ganancia al día</small><b id="r-dia">—</b></div>
+          <div class="grande"><small>Ganancia en 30 días</small><b id="r-mes">—</b></div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===================== PLATAFORMAS ===================== -->
+  <section>
+    <div class="wrap">
+      <div class="centro">
+        <div class="eyebrow">Todo conectado</div>
+        <h2>Una sola app, donde la necesites</h2>
+      </div>
+      <div class="grid plataformas">
+        <div class="card aparece"><div class="ico">📱</div><h3>Android</h3><p>Gratis en Google Play, desde Android 7.0.</p></div>
+        <div class="card aparece"><div class="ico">💻</div><h3>Web</h3><p>Tu negocio en la computadora, en app.invepos.com.</p></div>
+        <div class="card aparece"><div class="ico">📶</div><h3>Sin internet</h3><p>Vendes aunque se caiga la conexión.</p></div>
+        <div class="card aparece"><div class="ico">☁️</div><h3>Nube opcional</h3><p>Con cuenta, sincroniza varios teléfonos.</p></div>
+        <div class="card aparece"><div class="ico">🗂️</div><h3>Google Drive</h3><p>Respaldo manual o automático en tu cuenta.</p></div>
+        <div class="card aparece"><div class="ico">🌎</div><h3>Tres idiomas</h3><p>En español, inglés y portugués.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== COMPUTADORA ===================== -->
+  <section class="alt">
+    <div class="wrap bloque invertido">
+      <div class="media aparece" aria-hidden="true">
+        <div class="ventana">
+          <div class="top"><i></i><i></i><i></i><span>app.invepos.com</span></div>
+          <div class="escritorio">
+            <aside>
+              <div class="logo"><img src="assets/icono.png" alt=""><div><b>InvePos</b><small>Administración</small></div></div>
+              <nav>
+                <span class="activo"><em>◧</em>Panel</span><span><em>▤</em>Ventas</span><span><em>◫</em>Productos</span>
+                <span><em>⇄</em>Movimientos</span><span><em>☺</em>Clientes</span><span><em>▥</em>Suplidores</span>
+                <span><em>⏳</em>Créditos</span><span><em>▽</em>Gastos y caja</span><span><em>▦</em>Reportes</span>
+              </nav>
+            </aside>
+            <div class="panel">
+              <div class="cabecera"><b>Minimarket El Progreso</b><span>Salir</span></div>
+              <div class="cuerpo-panel">
+                <b class="titulo">Panel</b>
+                <small>Resumen de Minimarket El Progreso · Principal</small>
+                <div class="kpis4">
+                  <div><p><i style="background:#0169EF"></i>Ventas de hoy</p><b>RD$ 8,540</b><small>+12.5 % vs. período anterior</small><svg viewBox="0 0 100 24"><polyline points="0,18 15,14 30,16 45,9 60,12 75,6 100,4" fill="none" stroke="#0169EF" stroke-width="2"/></svg></div>
+                  <div><p><i style="background:#22C55E"></i>Ganancia neta de hoy</p><b>RD$ 2,130</b><small>Ganancia bruta hoy · RD$ 2,730</small><svg viewBox="0 0 100 24"><polyline points="0,16 15,17 30,12 45,13 60,8 75,10 100,6" fill="none" stroke="#22C55E" stroke-width="2"/></svg></div>
+                  <div><p><i style="background:#F59E0B"></i>Gastos de hoy</p><b>RD$ 600</b><small>Retiros aparte · RD$ 0</small><svg viewBox="0 0 100 24"><polyline points="0,12 15,15 30,10 45,16 60,14 75,17 100,13" fill="none" stroke="#F59E0B" stroke-width="2"/></svg></div>
+                  <div><p><i style="background:#8B5CF6"></i>Por cobrar</p><b>RD$ 2,450</b><small>Saldo pendiente de créditos activos</small></div>
+                </div>
+                <div class="actividad">
+                  <p class="ct">Actividad reciente</p>
+                  <div><span>Venta 1042<small>10:32 a. m.</small></span><b class="pos">RD$ 670</b></div>
+                  <div><span>Gasto<small>9:15 a. m. · Hielo</small></span><b class="neg">-RD$ 600</b></div>
+                  <div><span>Entrada de stock<small>8:40 a. m. · Arroz 5 lb</small></span><b>+24 unidades</b></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="muestra">Datos de ejemplo</div>
+        </div>
+      </div>
+      <div class="aparece">
+        <div class="eyebrow">Teléfono y computadora</div>
+        <h2>Tu negocio, también en la pantalla grande</h2>
+        <p>Con una cuenta opcional, con tu correo o con Google, tus datos se sincronizan en la nube de InvePos. Así trabajas en varios teléfonos y en la computadora con la misma información.</p>
+        <ul class="lista-check">
+          <li><strong>Sin instalar nada.</strong> Entra desde el navegador en app.invepos.com.</li>
+          <li><strong>Los mismos datos.</strong> Lo que vendes en el teléfono aparece en la computadora.</li>
+          <li><strong>Es opcional.</strong> Sin cuenta, todo se queda solo en tu teléfono.</li>
+        </ul>
+        <p style="margin-top:22px"><a class="btn" href="https://app.invepos.com/login">Entrar a InvePos web</a></p>
+        <p class="aviso-web">InvePos en la computadora es gratis durante el lanzamiento. Después formará parte del plan Pro.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PREGUNTAS ===================== -->
+  <section id="preguntas">
+    <div class="wrap">
+      <div class="centro">
+        <div class="eyebrow">Preguntas frecuentes</div>
+        <h2>Lo que más nos preguntan</h2>
+      </div>
+      <div class="preguntas">
+        <details class="faq aparece"><summary>¿Cuánto cuesta InvePos?</summary><p>La app es gratis y muestra anuncios de Google AdMob. InvePos en la computadora es gratis durante el lanzamiento. Después formará parte del plan Pro.</p></details>
+        <details class="faq aparece"><summary>¿Necesito internet para usarla?</summary><p>No. La app funciona sin conexión. Solo necesitas internet para sincronizar con tu cuenta, para el respaldo en Google Drive o para usar InvePos en la computadora.</p></details>
+        <details class="faq aparece"><summary>¿Tengo que crear una cuenta?</summary><p>No. Puedes usarla como invitado. Si quieres usar tu negocio en varios teléfonos o en la computadora, crea una cuenta opcional con tu correo o con Google.</p></details>
+        <details class="faq aparece"><summary>¿Cómo uso InvePos en la computadora?</summary><p>Entra a <a href="https://app.invepos.com/login">app.invepos.com</a> con la misma cuenta que usas en el teléfono. No hay que instalar nada.</p></details>
+        <details class="faq aparece"><summary>¿Qué pasa si cambio de teléfono?</summary><p>Si tienes cuenta, inicia sesión en el teléfono nuevo y tus datos se sincronizan. Si tenías respaldo en Google Drive, instala InvePos, conecta la misma cuenta de Google y recupera la copia.</p></details>
+      </div>
+      <p class="centro" style="margin-top:22px">¿Otra duda? <a href="soporte/">Visita la página de soporte</a>.</p>
+    </div>
+  </section>
+
+  <!-- ===================== CTA ===================== -->
   <section class="alt" id="descargar">
     <div class="wrap">
-      <div class="cta">
+      <div class="cta aparece">
+        <img class="mascota-cta" src="assets/mascota.png" alt="Mascota de InvePos saludando" loading="lazy">
         <h2>Lleva tu negocio en el bolsillo</h2>
         <p>Descarga InvePos gratis en Google Play. Requiere <strong>Android 7.0 o superior</strong>.</p>
-        <a class="btn" href="https://play.google.com/store/apps/details?id=com.sauvdev.invepos" target="_blank" rel="noopener">Descargar en Google Play</a>
+        <div class="acciones">
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.sauvdev.invepos" target="_blank" rel="noopener">Descargar en Google Play</a>
+          <a class="btn ghost" href="https://app.invepos.com/login">Entrar a la web</a>
+        </div>
       </div>
     </div>
   </section>
@@ -137,9 +321,10 @@
       </div>
       <div>
         <h4>Producto</h4>
+        <a href="#como-funciona">Cómo funciona</a>
         <a href="#funciones">Funciones</a>
-        <a href="#respaldo">Respaldo en Google Drive</a>
         <a href="#descargar">Descargar</a>
+        <a href="https://app.invepos.com/login">Entrar a la web</a>
       </div>
       <div>
         <h4>Ayuda y legal</h4>
@@ -155,6 +340,45 @@
     </div>
   </div>
 </footer>
-<script>document.getElementById('anio').textContent=new Date().getFullYear();</script>
+<script>
+{
+  document.getElementById('anio').textContent = new Date().getFullYear();
+
+  // Aparición suave de las secciones al desplazar
+  const els = document.querySelectorAll('.aparece');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(entradas => {
+      entradas.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+    }, { threshold: .15, rootMargin: '0px 0px -40px 0px' });
+    els.forEach(e => io.observe(e));
+  } else {
+    els.forEach(e => e.classList.add('visible'));
+  }
+
+  // Galería de pantallas
+  const gal = document.getElementById('galeria');
+  const paso = () => (gal.querySelector('figure')?.offsetWidth || 260) + 24;
+  document.getElementById('g-prev').addEventListener('click', () => gal.scrollBy({ left: -paso(), behavior: 'smooth' }));
+  document.getElementById('g-next').addEventListener('click', () => gal.scrollBy({ left: paso(), behavior: 'smooth' }));
+  gal.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') { e.preventDefault(); gal.scrollBy({ left: paso(), behavior: 'smooth' }); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); gal.scrollBy({ left: -paso(), behavior: 'smooth' }); }
+  });
+
+  // Calculadora de ganancia
+  const n = id => Math.max(0, parseFloat(document.getElementById(id).value) || 0);
+  const rd = v => 'RD$ ' + v.toLocaleString('es-DO', { maximumFractionDigits: 2 });
+  const calcular = () => {
+    const precio = n('c-precio'), costo = n('c-costo'), unid = n('c-unid');
+    const gu = precio - costo;
+    document.getElementById('r-unidad').textContent = rd(gu);
+    document.getElementById('r-margen').textContent = precio > 0 ? (gu / precio * 100).toLocaleString('es-DO', { maximumFractionDigits: 1 }) + ' %' : '—';
+    document.getElementById('r-dia').textContent = rd(gu * unid);
+    document.getElementById('r-mes').textContent = rd(gu * unid * 30);
+  };
+  document.getElementById('calc').addEventListener('input', calcular);
+  calcular();
+}
+</script>
 </body>
 </html>
